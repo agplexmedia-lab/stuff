@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Update on Chronovisor — AG Plex</title>
+
+  <link rel="apple-touch-icon" href="../assets/favicon-180.png">
+  <link rel="icon" type="image/png" href="../assets/favicon-180.png">
+  <link href="https://fonts.googleapis.com/css2?family=Bungee&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --bg:      #12161f;
+      --card:    #181d28;
+      --sunk:    #0e1420;
+      --text:    #dce4f0;
+      --muted:   #7080a0;
+      --dim:     #48566e;
+
+      --blue:    #2d6bbf;
+      --blue-lt: #4d8fdf;
+      --red:     #c83228;
+      --green:   #28985a;
+      --cyan:    #1898a8;
+
+      --border:  rgba(255,255,255,.08);
+      --maxw:    480px;
+
+      --banner-offset: 0px;
+      --tap: 54px;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
+
+    html, body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: 'Barlow', system-ui, -apple-system, sans-serif;
+      min-height: 100%;
+      -webkit-text-size-adjust: 100%;
+    }
+
+    body { padding: var(--banner-offset) 14px calc(28px + env(safe-area-inset-bottom)); }
+
+    #vhs-grain {
+      position: fixed;
+      inset: 0;
+      z-index: 9990;
+      pointer-events: none;
+      opacity: .05;
+      mix-blend-mode: screen;
+    }
+
+    .wrap { width: 100%; max-width: var(--maxw); margin: 0 auto; }
+
+    /* ── Header ── */
+    .top {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: calc(14px + env(safe-area-inset-top)) 0 14px;
+    }
+
+    .top a.home {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      text-decoration: none;
+      color: #9aa9c4;
+      font-family: 'Bungee', cursive;
+      font-size: 13px;
+      letter-spacing: 1.6px;
+    }
+
+    .top a.home img { width: 22px; height: 22px; border-radius: 3px; opacity: .9; }
+
+    /* ── Hero ── */
+    .hero {
+      background: #0d1220;
+      border: 1px solid rgba(255,255,255,.09);
+      border-radius: 4px;
+      overflow: hidden;
+      box-shadow: 0 6px 20px rgba(0,0,0,.5);
+      margin-bottom: 10px;
+    }
+
+    .hero-body { padding: 16px 16px 14px; }
+
+    .hero-brand {
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      margin-bottom: 9px;
+    }
+
+    .hero-brand img { width: 26px; height: 26px; border-radius: 3px; opacity: .92; }
+
+    .eyebrow {
+      font-size: 10.5px;
+      font-weight: 600;
+      letter-spacing: 2.2px;
+      color: var(--cyan);
+      text-transform: uppercase;
+    }
+
+    .hero h1 {
+      font-family: 'Bungee', cursive;
+      font-size: 27px;
+      line-height: 1.06;
+      color: #fff;
+      margin-bottom: 8px;
+      text-shadow: 1px 1px 0 rgba(0,0,0,.8);
+    }
+
+    .hero p {
+      font-size: 16px;
+      line-height: 1.6;
+      color: #a8b6cc;
+      margin-top: 12px;
+    }
+
+    .rainbow { display: flex; height: 5px; }
+    .rainbow span { flex: 1; }
+
+    #footerMount { margin-top: 22px; }
+
+    #footerMount * {
+      color: #7080a0 !important;
+      font-family: 'Barlow', sans-serif !important;
+      font-size: 13px !important;
+      text-align: center !important;
+    }
+
+    #footerMount a { color: #4d8fdf !important; text-decoration: none !important; }
+
+    #footerMount nav, #footerMount ul, #footerMount ol {
+      display: flex !important;
+      flex-wrap: wrap !important;
+      justify-content: center !important;
+      gap: 6px 14px !important;
+      list-style: none !important;
+      padding: 0 !important;
+      margin: 0 auto !important;
+    }
+  </style>
+</head>
+
+<body>
+  <canvas id="vhs-grain"></canvas>
+
+  <main class="wrap">
+
+    <div class="top">
+      <a class="home" href="https://agplexhub.com/home/">
+        <img src="../assets/favicon-180.png" alt="">AG PLEX
+      </a>
+    </div>
+
+    <div class="hero">
+      <div class="rainbow">
+        <span style="background:#c83228"></span>
+        <span style="background:#d4682a"></span>
+        <span style="background:#d4a820"></span>
+        <span style="background:#28985a"></span>
+        <span style="background:#3848b0"></span>
+        <span style="background:#1898a8"></span>
+      </div>
+      <div class="hero-body">
+        <div class="hero-brand">
+          <img src="../assets/favicon-180.png" alt="">
+          <span class="eyebrow">AG Plex</span>
+        </div>
+        <h1>Update on Chronovisor</h1>
+
+        <!-- EDIT MESSAGE HERE -->
+        <p>The most recent uploads of Chronovisor have been corrupted due to sketchy sourcing.</p>
+        <p>I have turned off auto sourcing until it is available from less sketchy means.</p>
+        <p>Sorry for the delay! Chronovisor will join the Plex ASAP.</p>
+        <p>- AG</p>
+        <!-- END MESSAGE -->
+      </div>
+    </div>
+
+  </main>
+
+  <div id="footerMount"></div>
+
+  <!-- GLOBAL BANNER LOADER -->
+  <script>
+  (async () => {
+    try {
+      if (document.body.dataset.noBanner === "true") return;
+      const cfgRes = await fetch("/assets/banner-config.json", { cache: "no-store" });
+      if (!cfgRes.ok) return;
+      const cfg = await cfgRes.json();
+      if (!cfg.enabled) return;
+      const bannerRes = await fetch(cfg.html_path || "/assets/banner.html", { cache: "no-store" });
+      if (!bannerRes.ok) return;
+      const html = await bannerRes.text();
+      const mount = document.createElement("div");
+      mount.innerHTML = html;
+      document.body.insertBefore(mount, document.body.firstChild);
+      function setOffset(){
+        const el = document.querySelector(".global-banner");
+        const h = el ? Math.ceil(el.getBoundingClientRect().height) : 0;
+        document.documentElement.style.setProperty("--banner-offset", h + "px");
+      }
+      setOffset();
+      window.addEventListener("resize", setOffset);
+    } catch {}
+  })();
+  </script>
+
+  <!-- GLOBAL FOOTER LOADER -->
+  <script>
+  (async () => {
+    try {
+      if (document.body.dataset.noFooter === "true") return;
+      const cfgRes = await fetch("/assets/footer-config.json", { cache: "no-store" });
+      if (!cfgRes.ok) return;
+      const cfg = await cfgRes.json();
+      if (!cfg.enabled) return;
+      const footerRes = await fetch(cfg.html_path || "/assets/footer.html", { cache: "no-store" });
+      if (!footerRes.ok) return;
+      const html = await footerRes.text();
+      const mount = document.getElementById("footerMount") || document.body;
+      const wrap = document.createElement("div");
+      wrap.innerHTML = html;
+      if (mount === document.body) document.body.appendChild(wrap);
+      else mount.replaceChildren(wrap);
+    } catch {}
+  })();
+  </script>
+
+  <!-- GRAIN -->
+  <script>
+  (function(){
+    const canvas = document.getElementById("vhs-grain");
+    const ctx = canvas.getContext("2d");
+    function resize(){ canvas.width = window.innerWidth; canvas.height = window.innerHeight; }
+    resize();
+    window.addEventListener("resize", resize);
+    function draw(){
+      const w=canvas.width, h=canvas.height, img=ctx.createImageData(w,h), d=img.data;
+      for(let i=0;i<d.length;i+=4){
+        const v=Math.random()*255|0;
+        d[i]=d[i+1]=d[i+2]=v; d[i+3]=18;
+      }
+      ctx.putImageData(img,0,0);
+      requestAnimationFrame(draw);
+    }
+    draw();
+  })();
+  </script>
+
+</body>
+</html>
